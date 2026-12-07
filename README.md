@@ -35,6 +35,7 @@ Monitor (CUA → Outlook / Chrome / etc.) → Notifier (CUA → Outlook / WhatsA
 ## Files
 - `prompts/monitor.md` — Monitor Bot system prompt
 - `prompts/notifier.md` — Notifier Bot system prompt
+- `duty-watch/` — optional Monitor Bot skills / hourly routines / conventions pack (sanitized; fill in your own PC, folders, dashboards on first run)
 - `example-workflow.md` — automated and approval workflows
 
 ## Where this lives
