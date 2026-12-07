@@ -29,14 +29,16 @@ Monitor (CUA → Outlook / Chrome / etc.) → Notifier (CUA → Outlook / WhatsA
 ## How to Use
 1. Create two Grok Bots
 2. Copy the system prompts from `/prompts`
-3. For Monitor: ask the bot to install the CUA driver, then open Outlook, Chrome, etc.
-4. Adjust channels and rules as needed (set auto-send or require approval)
+3. **After Monitor is installed:** apply the **full** `duty-watch-patch/` to Monitor Bot (skill + all routines + conventions — see that folder’s README)
+4. For Monitor: ask the bot to install the CUA driver, then open Outlook, Chrome, etc.
+5. Adjust channels and rules as needed (set auto-send or require approval)
 
 ## Files
 - `prompts/monitor.md` — Monitor Bot system prompt
 - `prompts/notifier.md` — Notifier Bot system prompt
-- `duty-watch/` — optional Monitor Bot skills / hourly routines / conventions pack (sanitized; fill in your own PC, folders, dashboards on first run)
+- `duty-watch-patch/` — **full Monitor Bot patch** (getting-started skill, four hourly routines, conventions). Apply the whole folder to Monitor after base install.
 - `example-workflow.md` — automated and approval workflows
+
 
 ## Where this lives
 - **GitHub (public):** https://github.com/Godric24/grok-bot-alert-duo
